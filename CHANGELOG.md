@@ -1,2 +1,2 @@
 previsões para versão v.1.0.0
-menções (#1)
+menções #1
